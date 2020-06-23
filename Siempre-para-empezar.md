@@ -1,7 +1,7 @@
 # Siempre para empezar:
 
 ### Activar Entorno virtual 
-. myvenv/bin/activate
+
 
 ### Actualizar MIGRATIONS
 python manage.py makemigrations appBookflix
