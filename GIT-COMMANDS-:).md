@@ -2,7 +2,7 @@
 
 
 - CREAR RAMA NUEVA
- >  $ git checkout -b [name_of_your_new_branch] (crea nueva rama local)
+ > $ git checkout -b [name_of_your_new_branch] (crea nueva rama local)
  > $ git push origin [name_of_your_new_branch] (la sube a repositorio remoto)
 
 - $git add nombreArchivo 
