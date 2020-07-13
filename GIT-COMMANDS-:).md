@@ -27,3 +27,7 @@
 - $ git reflog : historial completos de la branchs incluidos amends
 
 - $ git push origin -f : fuerza el push
+
+- Para VOLVER COMMIT
+    - $git reset --hard hashAlQueQueresVolver (HARD borra cambios y deja limpio el working directory) 
+    - $git git push origin -f
